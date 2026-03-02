@@ -1,0 +1,12 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+C:/Users/hanne/Documents/VSCode_projects/Lorenz_simulation/build/_deps/freetype-src/src/base/ftver.rc
+windows.h
+-
+
