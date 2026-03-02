@@ -1,5 +1,7 @@
 # Lorenz Simulation
 
+<img width="1631" height="1142" alt="image" src="https://github.com/user-attachments/assets/235d2d23-fd73-4d99-8f63-4476712218e6" />
+
 ## Overview
 
 A real-time, interactive simulation and visualisation of the Lorenz attractor implemented in C++ using SFML for rendering. The program simulates two nearly identical trajectories to demonstrate sensitivity to initial conditions, with per-particle trails and a 3D-to-2D camera projection. The code is written for C++20 and includes optional parallel integration via OpenMP.
